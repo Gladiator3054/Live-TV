@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "ch_001",
+    "name": "PTV Sports",
+    "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+    "logo": "https://i.imgur.com/CPm6GHA.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_002",
+    "name": "Geo News",
+    "url": "https://live.msnetworks.net/geo-news/master.m3u8",
+    "logo": "https://i.imgur.com/Op4EsaB.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_003",
+    "name": "PTV Home",
+    "url": "https://live.msnetworks.net/ptv-home/master.m3u8",
+    "logo": "https://i.imgur.com/O1Bavlz.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_004",
+    "name": "PTV Global",
+    "url": "https://live.msnetworks.net/ptv-global/master.m3u8",
+    "logo": "https://i.imgur.com/CWFI3wg.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_005",
+    "name": "PTV News",
+    "url": "https://live.msnetworks.net/ptv-news/master.m3u8",
+    "logo": "https://i.imgur.com/Fpn8VU7.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_006",
+    "name": "Hum Sitaray",
+    "url": "https://live.msnetworks.net/hum-sitaray/master.m3u8",
+    "logo": "https://i.imgur.com/D0A0eUJ.png",
+    "category": "PAK",
+    "quality": "480p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_007",
+    "name": "ARY News",
+    "url": "https://live.msnetworks.net/ary-news/master.m3u8",
+    "logo": "https://i.imgur.com/R4KtTbJ.jpg",
+    "category": "PAK",
+    "quality": "480p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_008",
+    "name": "Hum TV",
+    "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
+    "logo": "https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_009",
+    "name": "Samaa TV",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8",
+    "logo": "https://i.imgur.com/r3U4A1P.png",
+    "category": "PAK",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_010",
+    "name": "Bol Entertainment HD",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8",
+    "logo": "https://i.imgur.com/eajSRFo.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_011",
+    "name": "Dunya News",
+    "url": "https://live.msnetworks.net/dunya-news/master.m3u8",
+    "logo": "https://i.imgur.com/1PbtW0y.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_012",
+    "name": "24 News HD",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png",
+    "category": "PAK",
+    "quality": "HD",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_013",
+    "name": "Neo News",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8",
+    "logo": "https://i.imgur.com/9mrbPRs.png",
+    "category": "PAK",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_014",
+    "name": "KTN News",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8",
+    "logo": "https://i.imgur.com/RtEzpPQ.png",
+    "category": "PAK",
+    "quality": "360p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_015",
+    "name": "AVT Khyber",
+    "url": "https://live.msnetworks.net/avy-khyber/master.m3u8",
+    "logo": "https://i.imgur.com/FqkABWT.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_016",
+    "name": "92 News HD",
+    "url": "http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8",
+    "logo": "https://i.imgur.com/eqKrL9S.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_017",
+    "name": "Lahore News",
+    "url": "https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8",
+    "logo": "https://i.imgur.com/bQfQeEA.jpeg",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_018",
+    "name": "Madani Channel Urdu",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8",
+    "logo": "https://i.imgur.com/MitLeCJ.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_019",
+    "name": "Madani Channel English",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8",
+    "logo": "https://i.imgur.com/Abi9j0A.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_020",
+    "name": "Discover Pakistan",
+    "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
+    "logo": "https://i.imgur.com/IJH47fJ.png",
+    "category": "PAK",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_021",
+    "name": "Such TV",
+    "url": "https://video.primexsports.com/suchnews/live/playlist.m3u8",
+    "logo": "https://i.imgur.com/yYMh3JJ.png",
+    "category": "PAK",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_022",
+    "name": "Capital TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8",
+    "logo": "https://i.imgur.com/UxAE5O4.png",
+    "category": "PAK",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_023",
+    "name": "Cartoon Network (Pakistan)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "category": "PAK",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_024",
+    "name": "Minimax (Pakistan)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8",
+    "logo": "https://i.imgur.com/TJvf8vd.png",
+    "category": "PAK",
+    "quality": "360p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_025",
+    "name": "Ten Sports Pakistan",
+    "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+    "logo": "https://i.imgur.com/7qS6TcE.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_026",
+    "name": "PMI TV",
+    "url": "https://cdn.live247stream.com/pmi/tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/SfyCwXj.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_027",
+    "name": "ABN Urdu (540p)",
+    "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
+    "logo": "https://i.imgur.com/Y9ScPIl.png",
+    "category": "PAK",
+    "quality": "540p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_028",
+    "name": "Falak TV",
+    "url": "https://falak.rst.ae/index.m3u8",
+    "logo": "https://i.imgur.com/2TqlNsI.png",
+    "category": "PAK",
+    "quality": "480p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_029",
+    "name": "Zindagi TV",
+    "url": "https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8",
+    "logo": "https://i.imgur.com/XBHvR5J.png",
+    "category": "PAK",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_030",
+    "name": "Jeremiah TV",
+    "url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8",
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_031",
+    "name": "Isaac TV",
+    "url": "https://livecdn.live247stream.com/isaac/tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/RHDbsiO.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_032",
+    "name": "Joshua TV",
+    "url": "https://livecdn.live247stream.com/joshua/tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/x9xPR2h.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_033",
+    "name": "Grace Network",
+    "url": "https://livecdn.live247stream.com/grace/tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/QSaZPJ4.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_034",
+    "name": "Praise TV",
+    "url": "https://livecdn.live247stream.com/praise/tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/T9fIdLs.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_035",
+    "name": "JooMusic",
+    "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/KHuKQQL.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_036",
+    "name": "King TV",
+    "url": "https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8",
+    "logo": "https://i.imgur.com/dujrwRE.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_037",
+    "name": "Jalwa TV",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8",
+    "logo": "https://i.imgur.com/HWb5Iat.png",
+    "category": "PAK",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_038",
+    "name": "Paighan TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8",
+    "logo": "https://i.imgur.com/zokC3gO.png",
+    "category": "PAK",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_039",
+    "name": "ABN News",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8",
+    "logo": "https://i.imgur.com/R7BThkR.jpeg",
+    "category": "PAK",
+    "quality": "360p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_040",
+    "name": "A-Plus TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
+    "logo": "https://i.imgur.com/uu0UJme.png",
+    "category": "PAK",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_041",
+    "name": "News One",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8",
+    "logo": "https://i.imgur.com/ivrRYMk.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_042",
+    "name": "Masala TV",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg",
+    "category": "PAK",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_043",
+    "name": "365 News",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8",
+    "logo": "https://i.imgur.com/8I6PWof.png",
+    "category": "PAK",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_044",
+    "name": "Kay2 HD",
+    "url": "https://live.msnetworks.net/kay-2/master.m3u8",
+    "logo": "https://i.imgur.com/CRKk0iP.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_045",
+    "name": "A Sports",
+    "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+    "logo": "https://i.imgur.com/EVJuFRs.png",
+    "category": "PAK",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_046",
+    "name": "Peace TV Urdu",
+    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8",
+    "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg",
+    "category": "PAK",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_047",
+    "name": "M News",
+    "url": "https://cdn.rabta.stream/M-News/index.m3u8",
+    "logo": "https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png",
+    "category": "PAK",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_048",
+    "name": "M Sports",
+    "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+    "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "category": "PAK",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_049",
+    "name": "Paigham Television",
+    "url": "https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8",
+    "logo": "https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png",
+    "category": "PAK",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_050",
+    "name": "Fazal TV",
+    "url": "http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/c0fvKia.png",
+    "category": "PAK",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_051",
+    "name": "Star Maa HD",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8",
+    "logo": "https://i.imgur.com/5c9PVS0.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_052",
+    "name": "Star Maa Movies HD",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_053",
+    "name": "Star Pravah HD",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8",
+    "logo": "https://i.imgur.com/ZT0u7AK.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_054",
+    "name": "Star Bharat",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8",
+    "logo": "https://i.imgur.com/Q8ajPij.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "name": "Aaj Tak HD",
+    "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_055"
+  },
+  {
+    "name": "ABP News",
+    "url": "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_056"
+  },
+  {
+    "name": "Awaaz India TV",
+    "url": "https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8",
+    "logo": "https://i.imgur.com/eKQs51V.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_057"
+  },
+  {
+    "name": "India TV",
+    "url": "https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_058"
+  },
+  {
+    "name": "NDTV 24x7",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_059"
+  },
+  {
+    "name": "NDTV",
+    "url": "https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_060"
+  },
+  {
+    "name": "Republic Bangla",
+    "url": "https://cdn.pishow.tv/ott/live/270/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_061"
+  },
+  {
+    "name": "Republic Bharat",
+    "url": "https://cdn.pishow.tv/ott/live/1053/master.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_062"
+  },
+  {
+    "name": "Zee News",
+    "url": "https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_063"
+  },
+  {
+    "name": "Zee Cinema HD",
+    "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_064"
+  },
+  {
+    "name": "News18 India",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_065"
+  },
+  {
+    "name": "News18 Assam North-East",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_066"
+  },
+  {
+    "name": "News18 Bangla",
+    "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BANGLA/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_067"
+  },
+  {
+    "name": "Times Now Navbharat",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_068"
+  },
+  {
+    "name": "Times Now Navbharat HD",
+    "url": "https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_069"
+  },
+  {
+    "name": "B4U Movies",
+    "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8",
+    "logo": "https://i.imgur.com/M9kMFJl.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_070"
+  },
+  {
+    "name": "9XM",
+    "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_071"
+  },
+  {
+    "name": "Mastiii",
+    "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8",
+    "logo": "https://i.imgur.com/lxgXHx4.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_072"
+  },
+  {
+    "name": "Zoom (India)",
+    "url": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_073"
+  },
+  {
+    "name": "Sony Entertainment Television HD",
+    "url": "http://38.96.178.205/SONYHD/index.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_074"
+  },
+  {
+    "name": "Sony Max",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_075"
+  },
+  {
+    "name": "Dangal 2",
+    "url": "https://live-dangal2.akamaized.net/liveabr/playlist.m3u8",
+    "logo": "https://i.imgur.com/BEr1r7L.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_076"
+  },
+  {
+    "name": "Dangal TV",
+    "url": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_077"
+  },
+  {
+    "name": "Shemaroo Josh",
+    "url": "https://cdn.pishow.tv/ott/live/337/master.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_078"
+  },
+  {
+    "name": "Shemaroo Marathi Bana",
+    "url": "https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_079"
+  },
+  {
+    "name": "Epic Bharat",
+    "url": "https://fta.ektv.in/live/471/master.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png?lock=720x540",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": "",
+    "id": "ch_080"
+  },
+  {
+    "name": "Epic Bharat Digital",
+    "url": "https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png?lock=720x540",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_081"
+  },
+  {
+    "name": "Pitaara",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_082"
+  },
+  {
+    "name": "Pitaara Comedy",
+    "url": "https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/PitaaraComedy_15/chunks.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_083"
+  },
+  {
+    "name": "PTC Chakde",
+    "url": "https://cdn.pishow.tv/ott/live/449/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_CHAKDE/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_084"
+  },
+  {
+    "name": "PTC Music",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_MUSIC/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_085"
+  },
+  {
+    "name": "Colors",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8",
+    "logo": "https://i.imgur.com/M8uCJ0D.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_086"
+  },
+  {
+    "name": "Colors Cineplex",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_087"
+  },
+  {
+    "name": "NewStar",
+    "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
+    "logo": "https://play-lh.googleusercontent.com/JLiLXoTU8b57K5qjOdLZ_vlsZ45DpKdVOsobf9WIOYuX9MzEztvmdnTDJOSjnasmOlC4ZblYfgBb7nYYz2fBZw=w240-h480-rw",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_088"
+  },
+  {
+    "name": "Star Jalsha HD",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
+    "logo": "https://i.imgur.com/IlufzR5.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_089"
+  },
+  {
+    "name": "TV9 Bangla",
+    "url": "https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_090"
+  },
+  {
+    "name": "TV9 Bharatvarsh",
+    "url": "https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_091"
+  },
+  {
+    "name": "India Today",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TODAY/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_092"
+  },
+  {
+    "name": "Good News Today",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_093"
+  },
+  {
+    "name": "News Nation",
+    "url": "https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s143596_ld_h15_aa.png?lock=720x540",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_094"
+  },
+  {
+    "name": "Aastha",
+    "url": "https://cdn.pishow.tv/ott/live/1454/master.m3u8",
+    "logo": "https://i.imgur.com/IqgrV92.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_095"
+  },
+  {
+    "name": "Aastha HD",
+    "url": "https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8",
+    "logo": "https://i.imgur.com/IqgrV92.png",
+    "category": "IND",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_096"
+  },
+  {
+    "name": "Sanskar TV",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSKAR/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_097"
+  },
+  {
+    "name": "Goldmines",
+    "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_098"
+  },
+  {
+    "name": "Goldmines Action",
+    "url": "https://fta.ektv.in/live/584/master.m3u8",
+    "logo": "https://yt3.googleusercontent.com/_X6U6bMLF-pTu5wBMFwsSI6aubGrXk2B0kUKdGiLIMqFLyDIne4Ot4ro76BS1S8fX3pWcCwS=s900-c-k-c0x00ffffff-no-rj",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": "",
+    "id": "ch_099"
+  },
+  {
+    "name": "Big Magic",
+    "url": "http://103.175.73.12:8080/live/13/13_0.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002YJ850.png?lock=720x540",
+    "category": "IND",
+    "quality": "576p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+    "referrer": "",
+    "id": "ch_100"
+  },
+  {
+    "name": "CNBC TV18",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_101"
+  },
+  {
+    "name": "CNBC TV18 Prime HD",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_102"
+  },
+  {
+    "name": "CNBC Awaaz",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_103"
+  },
+  {
+    "name": "Sansad TV 1 HD",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "IND",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": "",
+    "id": "ch_104"
+  },
+  {
+    "id": "ch_105",
+    "name": "Star Sports Khel",
+    "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_106",
+    "name": "FTF Sports",
+    "url": "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8",
+    "logo": "https://i.imgur.com/yvUjOI3.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_107",
+    "name": "World of Freesports",
+    "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/lta5Mog.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_108",
+    "name": "beIN SPORTS XTRA en Espanol",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_109",
+    "name": "Willow Sports",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_110",
+    "name": "NBC Sports NOW",
+    "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008",
+    "logo": "https://i.imgur.com/EzNf2Yx.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_111",
+    "name": "T Sports 7",
+    "url": "https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8",
+    "logo": "https://i.imgur.com/KyI0s5n.png",
+    "category": "Sports",
+    "quality": "240p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_112",
+    "name": "beIN SPORTS XTRA",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+    "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_113",
+    "name": "Pluto TV E-Sports",
+    "url": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8",
+    "logo": "https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png",
+    "category": "Sports",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_114",
+    "name": "TVS Women Sports",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
+    "logo": "https://i.imgur.com/8hC4PfF.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_115",
+    "name": "TyC Sports",
+    "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_116",
+    "name": "TVS Sports",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8",
+    "logo": "https://i.imgur.com/Lwwq62E.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_117",
+    "name": "Fubo Sports Network",
+    "url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8",
+    "logo": "https://i.imgur.com/qFNRJLb.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_118",
+    "name": "HBCU-GO Sports",
+    "url": "https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8",
+    "logo": "https://i.imgur.com/TY6sx5W.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_119",
+    "name": "SportsGrid",
+    "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/ulGKX30.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_120",
+    "name": "Swerve Sports",
+    "url": "https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8",
+    "logo": "https://i.imgur.com/GT0Yi2T.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_121",
+    "name": "Sports First TV",
+    "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
+    "logo": "https://i.imgur.com/Vxnwrjm.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_122",
+    "name": "Premier Sports 2",
+    "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8",
+    "logo": "https://i.imgur.com/UQeXWd2.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_123",
+    "name": "TVS Classic Sports",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8",
+    "logo": "https://i.imgur.com/auR0Mi6.png",
+    "category": "Sports",
+    "quality": "360p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_124",
+    "name": "Oman Sports TV",
+    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+    "logo": "https://i.imgur.com/1omi7p8.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_125",
+    "name": "Premier Sports",
+    "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8",
+    "logo": "https://i.imgur.com/BURPHzI.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_126",
+    "name": "CBS Sports HQ",
+    "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
+    "logo": "https://i.imgur.com/q8BENJg.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_127",
+    "name": "CBS Sports Golazo Network",
+    "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
+    "logo": "https://i.imgur.com/eMjutHS.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_128",
+    "name": "Sports Television",
+    "url": "https://live.koryocdn.org/sports/index.m3u8",
+    "logo": "https://i.imgur.com/HvFpGeH.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_129",
+    "name": "Fox Sports News",
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
+    "logo": "https://i.imgur.com/FhMQrJk.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_130",
+    "name": "DD Sports",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_131",
+    "name": "L'Equipe",
+    "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
+    "logo": "https://i.imgur.com/t35zhM9.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_132",
+    "name": "Bahrain Sports 1",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+    "logo": "https://i.imgur.com/fBpLsbC.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_133",
+    "name": "Bahrain Sports 2",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+    "logo": "https://i.imgur.com/ZkuZmIo.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_134",
+    "name": "CRTV Sports and Entertainment SD",
+    "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
+    "logo": "https://i.imgur.com/DiIei9F.png",
+    "category": "Sports",
+    "quality": "360p",
+    "userAgent": "",
+    "referrer": "https://crtv.cm/live/crtv-sport"
+  },
+  {
+    "id": "ch_135",
+    "name": "FightBox",
+    "url": "https://webtvstream.bhtelecom.ba/fightbox.m3u8",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+    "referrer": ""
+  },
+  {
+    "id": "ch_136",
+    "name": "PTV Sports",
+    "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+    "logo": "https://i.imgur.com/CPm6GHA.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_137",
+    "name": "Ten Sports Pakistan",
+    "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+    "logo": "https://i.imgur.com/7qS6TcE.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_138",
+    "name": "A Sports",
+    "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+    "logo": "https://i.imgur.com/EVJuFRs.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_139",
+    "name": "M Sports",
+    "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+    "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_140",
+    "name": "DD Sports HD",
+    "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
+    "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_141",
+    "name": "More Than Sports TV",
+    "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+    "logo": "https://i.imgur.com/SLrjImc.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_142",
+    "name": "Trace Sport Stars SD",
+    "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8",
+    "logo": "https://i.imgur.com/FabFP5A.png",
+    "category": "Sports",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "referrer": "https://trace.plus"
+  },
+  {
+    "id": "ch_143",
+    "name": "HTV Sports",
+    "url": "https://dethich.pw/htvthethao/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_144",
+    "name": "MRTV Sports",
+    "url": "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8",
+    "logo": "https://i.imgur.com/cFTR4kC.png",
+    "category": "Sports",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_145",
+    "name": "Cricket Gold",
+    "url": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8",
+    "logo": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_146",
+    "name": "FIFA+",
+    "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "category": "Sports",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_147",
+    "name": "FIFA+ Hispanic America",
+    "url": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_148",
+    "name": "FIFA+ Portuguese",
+    "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_149",
+    "name": "FIFA+ Italy",
+    "url": "https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_150",
+    "name": "FIFA+ Women",
+    "url": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8",
+    "logo": "https://i.imgur.com/xy9ZxVO.png",
+    "category": "Sports",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_151",
+    "name": "PBS Kids Mountain",
+    "url": "https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_152",
+    "name": "PBS Kids Hawaii",
+    "url": "https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8",
+    "logo": "https://i.imgur.com/ambc9le.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_153",
+    "name": "PBS Kids Pacific",
+    "url": "https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_154",
+    "name": "PBS Kids Eastern/Central",
+    "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_155",
+    "name": "HappyKids",
+    "url": "https://dil9xdvretp0f.cloudfront.net/index.m3u8",
+    "logo": "https://i.imgur.com/cPrUCFw.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_156",
+    "name": "Nickelodeon (Brazil)",
+    "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "category": "Kids",
+    "quality": "480p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_157",
+    "name": "Pluto TV Kids LatAm",
+    "url": "https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8",
+    "logo": "https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_158",
+    "name": "Dios Te Ve Kids",
+    "url": "https://s.emisoras.tv:8081/diostevekids/index.m3u8",
+    "logo": "https://i.imgur.com/GnZicVH.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_159",
+    "name": "90s Kids TV 2",
+    "url": "https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8",
+    "logo": "https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_160",
+    "name": "Forever Kids",
+    "url": "https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8",
+    "logo": "https://i.imgur.com/deeQqYZ.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_161",
+    "name": "LEGO Kids TV",
+    "url": "https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8",
+    "logo": "https://i.imgur.com/tMfEsVr.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_162",
+    "name": "Pluto TV Kids",
+    "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
+    "logo": "https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_163",
+    "name": "90's Kids",
+    "url": "https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8",
+    "logo": "https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG_1731836283044.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_164",
+    "name": "TVCARiB Kids & Teens",
+    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8",
+    "logo": "https://i.imgur.com/fvGlwKo.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_165",
+    "name": "Cartoon Cartoons",
+    "url": "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8",
+    "logo": "https://cartooncartoons.thatsoretro.com/logo",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_166",
+    "name": "PBS Kids",
+    "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
+    "logo": "https://i.imgur.com/fg8c9WK.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_167",
+    "name": "Cartoon Network (United States)",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_168",
+    "name": "TVOKids",
+    "url": "https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_169",
+    "name": "Moonbug Kids",
+    "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/auecTS3.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_170",
+    "name": "Cartoonito Latin America Mexico",
+    "url": "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_171",
+    "name": "Cartoonito (Italy) HD",
+    "url": "https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8",
+    "logo": "https://i.imgur.com/6vYWCD0.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_172",
+    "name": "Sat 7 Kids",
+    "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
+    "logo": "https://i.imgur.com/M0ik0i2.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_173",
+    "name": "KidsFlix",
+    "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50",
+    "logo": "https://i.imgur.com/4Pn0ADQ.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_174",
+    "name": "3ABN Kids",
+    "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/z3npqO1.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_175",
+    "name": "Xtrema Cartoons",
+    "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8",
+    "logo": "https://i.imgur.com/X2d8y4e.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": "https://xtrematv.com/?p=1390"
+  },
+  {
+    "id": "ch_176",
+    "name": "PBS Kids Alaska",
+    "url": "https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8",
+    "logo": "https://i.imgur.com/ambc9le.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_177",
+    "name": "13 Kids",
+    "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
+    "logo": "https://i.imgur.com/8WJUbSD.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_178",
+    "name": "Akili Kids!",
+    "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/xFm2co6.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_179",
+    "name": "BeJoy.kids",
+    "url": "https://stream.paroledivita.org/bejoy.m3u8",
+    "logo": "https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_180",
+    "name": "Botflix Kids",
+    "url": "https://hls.botflix.tv/kids/index.m3u8",
+    "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_181",
+    "name": "Cartoon Network (Pakistan)",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_182",
+    "name": "Extrema Kids TV",
+    "url": "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_183",
+    "name": "Discovery Kids Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_184",
+    "name": "Cartoon Network Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_185",
+    "name": "Cartoon Network Asia HD",
+    "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "category": "Kids",
+    "quality": "720p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_186",
+    "name": "Kids Movie Club",
+    "url": "https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8",
+    "logo": "https://i.imgur.com/avFk0Tt.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_187",
+    "name": "Kuriakos Kids",
+    "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/SRX6EPY.png",
+    "category": "Kids",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_188",
+    "name": "Unique TV",
+    "url": "https://fta.ektv.in/live/688/master.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
+    "category": "Kids",
+    "quality": "576p",
+    "userAgent": "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_189",
+    "name": "ABC Kids",
+    "url": "https://c.mjh.nz/abc-kids.m3u8",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_190",
+    "name": "Bravo! Kids TV",
+    "url": "https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8",
+    "logo": "https://i.imgur.com/JcJ6fQ9.png",
+    "category": "Kids",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_191",
+    "name": "Italiana",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_192",
+    "name": "Asharq Documentary",
+    "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+    "logo": "https://i.imgur.com/v6VsFEt.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_193",
+    "name": "Documentary+",
+    "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
+    "logo": "https://i.imgur.com/x57klfS.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_194",
+    "name": "Karbala Documentary",
+    "url": "https://ktvlive.online/stream/hls/ch3.m3u8",
+    "logo": "https://www.karbala-tv.iq/documentary/static/img/logo.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_195",
+    "name": "DocuBox",
+    "url": "https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8",
+    "logo": "https://i.imgur.com/pX4U9OG.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_196",
+    "name": "HRT 3",
+    "url": "https://webtvstream.bhtelecom.ba/hrt3.m3u8",
+    "logo": "https://i.imgur.com/4OrOJRx.png",
+    "category": "Documentary",
+    "quality": "720p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_197",
+    "name": "CGTN Documentary",
+    "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+    "logo": "https://i.imgur.com/JHv0WxM.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_198",
+    "name": "Viasat Nature (Bulgaria)",
+    "url": "https://shift03.isp.bg/ViasatNature_HD/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_199",
+    "name": "Viasat Explore (Bulgaria)",
+    "url": "https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_200",
+    "name": "Viasat History (Bulgaria)",
+    "url": "https://shift03.isp.bg/ViasatHistory_HD/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_201",
+    "name": "Safari TV",
+    "url": "https://fta.ektv.in/live/410/master.m3u8",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAFARI_TV/images/LOGO_HD/image.png",
+    "category": "Documentary",
+    "quality": "576p",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_202",
+    "name": "DocuBay TV",
+    "url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8",
+    "logo": "https://i.imgur.com/OGyeLLR.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_203",
+    "name": "RT Documentary Russian",
+    "url": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
+    "logo": "https://i.imgur.com/aeu5zIC.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_204",
+    "name": "National Geographic (Romania)",
+    "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_205",
+    "name": "National Geographic Wild (Romania) HD",
+    "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+    "category": "Documentary",
+    "quality": "HD",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_206",
+    "name": "BBC Earth US",
+    "url": "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_207",
+    "name": "Asharq Discovery",
+    "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+    "logo": "https://i.imgur.com/Czxi7yk.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_208",
+    "name": "Autentic History",
+    "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8",
+    "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_209",
+    "name": "History Hit",
+    "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/ulHoqlP.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_210",
+    "name": "History (Mexico)",
+    "url": "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+    "category": "Documentary",
+    "quality": "720p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_211",
+    "name": "Viasat History (Romania)",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_212",
+    "name": "NatureTime ES",
+    "url": "https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8",
+    "logo": "https://i.imgur.com/72JmyjM.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_213",
+    "name": "NatureTime UK",
+    "url": "https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/72JmyjM.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_214",
+    "name": "NatureTime AU",
+    "url": "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8",
+    "logo": "https://i.imgur.com/72JmyjM.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_215",
+    "name": "NatureTime France",
+    "url": "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/72JmyjM.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_216",
+    "name": "Persiana Docs",
+    "url": "https://scihls.persiana.live/hls/stream.m3u8",
+    "logo": "",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_217",
+    "name": "Love Nature HD",
+    "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+    "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_218",
+    "name": "Viasat Nature (Romania)",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_219",
+    "name": "WildEarth",
+    "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
+    "logo": "https://i.imgur.com/Vhv5gjN.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_220",
+    "name": "Adventure Earth",
+    "url": "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8",
+    "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
+    "category": "Documentary",
+    "quality": "1080p",
+    "userAgent": "",
+    "referrer": ""
+  },
+  {
+    "id": "ch_221",
+    "name": "BBC Earth Hungary",
+    "url": "http://88.212.7.14/live/bbce_hun/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_222",
+    "name": "National Geographic (Hungary)",
+    "url": "http://88.212.7.14/live/ngc_hun/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_223",
+    "name": "National Geographic Wild (Hungary)",
+    "url": "http://88.212.7.14/live/ngw_hun/index.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_224",
+    "name": "History (Hungary)",
+    "url": "http://88.212.7.14/live/history_hun/index.m3u8",
+    "logo": "https://i.imgur.com/OWIK7FJ.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_225",
+    "name": "National Geographic Wild (Czech Republic)",
+    "url": "http://88.212.15.50/live/test_ngw/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_226",
+    "name": "National Geographic (Czech Republic)",
+    "url": "http://88.212.15.50/live/test_ngc/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_227",
+    "name": "Spektrum (Hungary)",
+    "url": "http://88.212.7.14/live/spektrum_hun/index.m3u8",
+    "logo": "https://i.imgur.com/GmFRQ82.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_228",
+    "name": "History (Czech Republic)",
+    "url": "http://88.212.15.50/live/test_history/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+    "referrer": ""
+  },
+  {
+    "id": "ch_229",
+    "name": "Dvojka",
+    "url": "http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8",
+    "logo": "https://i.imgur.com/ft10wQn.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "referrer": ""
+  },
+  {
+    "id": "ch_230",
+    "name": "Viasat Explore (Czech Republic)",
+    "url": "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8",
+    "logo": "https://i.imgur.com/DyT5pKB.png",
+    "category": "Documentary",
+    "quality": "",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": ""
+  }
+]

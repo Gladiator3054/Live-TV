@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LiveTV" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">@color/bg_midnight</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorPrimary">@color/accent_cyan</item>
+        <item name="colorSecondary">@color/accent_violet</item>
+        <item name="android:statusBarColor">@color/bg_midnight</item>
+        <item name="android:navigationBarColor">@color/bg_midnight</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/bg_midnight</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.LiveTV.BottomSheet</item>
+    </style>
+
+    <style name="Theme.LiveTV.Player" parent="Theme.LiveTV">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="ThemeOverlay.LiveTV.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.LiveTV.BottomSheet</item>
+    </style>
+
+    <style name="Widget.LiveTV.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/bg_surface</item>
+    </style>
+</resources>

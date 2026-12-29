@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0B1020</color>
+    <color name="bg_midnight">#080D1A</color>
+    <color name="bg_surface">#11182C</color>
+    <color name="bg_surface_elevated">#17213B</color>
+    <color name="bg_card_pressed">#1E2B4D</color>
+    <color name="stroke_subtle">#243359</color>
+    <color name="stroke_focus">#00D4FF</color>
+
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_cyan_soft">#2200D4FF</color>
+    <color name="accent_violet">#7B5CFF</color>
+    <color name="live_red">#FF3B5C</color>
+    <color name="live_red_soft">#2BFF3B5C</color>
+    <color name="gold_fav">#FFC843</color>
+
+    <color name="text_primary">#F4F7FF</color>
+    <color name="text_secondary">#99A9CC</color>
+    <color name="text_muted">#62739A</color>
+
+    <!-- Category accent colors -->
+    <color name="cat_pak">#16A34A</color>
+    <color name="cat_ind">#F97316</color>
+    <color name="cat_sports">#0EA5E9</color>
+    <color name="cat_kids">#EC4899</color>
+    <color name="cat_doc">#8B5CF6</color>
+    <color name="cat_custom">#14B8A6</color>
+</resources>
