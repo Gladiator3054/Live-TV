@@ -35,8 +35,8 @@ data class AppUpdateInfo(
 
 object AppUpdater {
 
-    // Pre-configured GitHub Releases repo for automatic in-app updates
-    const val DEFAULT_UPDATE_SOURCE = "Gladiator3054/Live-TV"
+    // Pre-configured GitHub update manifest for automatic in-app updates
+    const val DEFAULT_UPDATE_SOURCE = "https://raw.githubusercontent.com/Gladiator3054/Live-TV/main/version.json"
 
     private const val CHECK_INTERVAL_MS = 6L * 60L * 60L * 1000L // 6 hours
 
